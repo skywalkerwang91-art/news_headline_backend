@@ -1,0 +1,448 @@
+slide size 12192000 6858000
+
+===== SLIDE 1 =====
+  - [矩形 9] type=AUTO_SHAPE (1)
+  - [任意多边形: 形状 66] type=FREEFORM (5)
+  - [图片 3] type=PICTURE (13)
+  - [图片 50] type=PICTURE (13)
+  - [图片 2] type=PICTURE (13)
+  - [文本框 1] type=TEXT_BOX (17)
+      TEXT: 《人工智能导引》  智能体实验+结题报告
+
+  - [组合 10] type=GROUP (6)
+  - [组合 23] type=GROUP (6)
+  - [图片 5] type=PICTURE (13)
+  NOTES: 人的思维是否具有客观的真理性，这并不是一个理论的问题，而是一个实践的问题。
+——马克思，《关于费尔巴哈的提纲》
+
+===== SLIDE 2 =====
+  - [标题 1] type=PLACEHOLDER (14)
+      TEXT: 第4次   智能体实验作业
+  - [文本框 7] type=TEXT_BOX (17)
+      TEXT: 作业要求  完成三道零代码智能体实践题，总分 100 分，具体任务与评分见「03 作业安排」。
+
+
+  - [文本框 4] type=TEXT_BOX (17)
+      TEXT: 在实验报告模版见群文件，完成后在平台上作为附件提交。
+  - [文本框 8] type=TEXT_BOX (17)
+      TEXT: 武汉大学通识课平台
+https://aix.whu.edu.cn
+
+===== SLIDE 3 =====
+  - [Google Shape;221;p37] type=PLACEHOLDER (14)
+      TEXT: 案例讲解
+  - [图片 1] type=PICTURE (13)
+  - [Google Shape;223;p37] type=AUTO_SHAPE (1)
+  - [Google Shape;224;p37] type=PLACEHOLDER (14)
+      TEXT: 01
+  - [图片 2] type=PICTURE (13)
+
+===== SLIDE 4 =====
+  - [标题 1] type=PLACEHOLDER (14)
+      TEXT: 案例1-猜数游戏
+  - [文本框 4] type=TEXT_BOX (17)
+      TEXT: 1.进入工作台，创建智能体
+
+
+  - [图片 2] type=PICTURE (13)
+  - [图片 3] type=PICTURE (13)
+  - [流程图: 终止 5] type=AUTO_SHAPE (1)
+
+===== SLIDE 5 =====
+  - [标题 1] type=PLACEHOLDER (14)
+      TEXT: 案例1-猜数游戏
+  - [文本框 4] type=TEXT_BOX (17)
+      TEXT: 2.根据需求输入相应提示框
+   创建智能体
+
+
+  - [图片 5] type=PICTURE (13)
+
+===== SLIDE 6 =====
+  - [标题 1] type=PLACEHOLDER (14)
+      TEXT: 案例1-猜数游戏
+  - [文本框 4] type=TEXT_BOX (17)
+      TEXT: 3.测试当前设置的智能体的功能并发布
+
+
+  - [图片 5] type=PICTURE (13)
+
+===== SLIDE 7 =====
+  - [标题 1] type=PLACEHOLDER (14)
+      TEXT: 案例2-猜数游戏2
+  - [文本框 4] type=TEXT_BOX (17)
+      TEXT: 该案例在案例1基础上额外使用“变量”来构建了功能更加复杂的智能体。通过变量功能，可以让用户在开启新一轮对话时，提前设定提示词中的参数。
+
+1.进行变量设置
+
+  - [图片 6] type=PICTURE (13)
+
+===== SLIDE 8 =====
+  - [标题 1] type=PLACEHOLDER (14)
+      TEXT: 案例2-猜数游戏2
+  - [文本框 4] type=TEXT_BOX (17)
+      TEXT: 
+2.点击“确认”按钮后，在消息输入框中输入“开始”便可以发布智能体了
+
+  - [图片 7] type=PICTURE (13)
+
+===== SLIDE 9 =====
+  - [标题 1] type=PLACEHOLDER (14)
+      TEXT: 案例3-英语四级考试助手
+  - [文本框 4] type=TEXT_BOX (17)
+      TEXT: 
+该案例在案例2基础上额外使用“题目类型”来构建了功能更加复杂的智能体。也是通过变量功能，可以让用户在开启新一轮对话时，提前设定提示词中的参数。
+
+1.变量设置
+
+  - [图片 9] type=PICTURE (13)
+
+===== SLIDE 10 =====
+  - [标题 1] type=PLACEHOLDER (14)
+      TEXT: 案例3-英语四级考试助手
+  - [文本框 4] type=TEXT_BOX (17)
+      TEXT: 
+
+2.进行测试
+
+
+同学们可以测试更多其他题型，确认大模型的输出是否符合预期。
+  - [图片 11] type=PICTURE (13)
+
+===== SLIDE 11 =====
+  - [标题 1] type=PLACEHOLDER (14)
+      TEXT: 案例4-RAG-搭建智能学习助手
+  - [文本框 4] type=TEXT_BOX (17)
+      TEXT: 该案例在案例3基础上额外使用“创建知识库”来构建了功能更加复杂的智能体。
+
+1.创建知识库
+
+
+  - [图片 9] type=PICTURE (13)
+
+===== SLIDE 12 =====
+  - [标题 1] type=PLACEHOLDER (14)
+      TEXT: 案例4-RAG-搭建智能学习助手
+  - [文本框 4] type=TEXT_BOX (17)
+      TEXT: 2 按自己需求设置知识库的切片方式
+
+
+
+  - [图片 8] type=PICTURE (13)
+
+===== SLIDE 13 =====
+  - [标题 1] type=PLACEHOLDER (14)
+      TEXT: 案例4-RAG-搭建智能学习助手
+  - [文本框 4] type=TEXT_BOX (17)
+      TEXT: 3 设置参数、向量模型、排序模型
+
+
+
+
+  - [图片 9] type=PICTURE (13)
+
+===== SLIDE 14 =====
+  - [标题 1] type=PLACEHOLDER (14)
+      TEXT: 案例4-RAG-搭建智能学习助手
+  - [文本框 4] type=TEXT_BOX (17)
+      TEXT: 4 设置排序模型模式
+
+
+
+
+
+  - [图片 8] type=PICTURE (13)
+
+===== SLIDE 15 =====
+  - [标题 1] type=PLACEHOLDER (14)
+      TEXT: 案例4-RAG-搭建智能学习助手
+  - [文本框 4] type=TEXT_BOX (17)
+      TEXT: 5 根据需求设置相应参数
+
+
+
+
+
+  - [图片 2] type=PICTURE (13)
+
+===== SLIDE 16 =====
+  - [标题 1] type=PLACEHOLDER (14)
+      TEXT: 案例4-RAG-搭建智能学习助手
+  - [文本框 4] type=TEXT_BOX (17)
+      TEXT: 6 上传文件
+
+
+
+
+
+
+  - [图片 8] type=PICTURE (13)
+
+===== SLIDE 17 =====
+  - [标题 1] type=PLACEHOLDER (14)
+      TEXT: 案例4-RAG-搭建智能学习助手
+  - [文本框 4] type=TEXT_BOX (17)
+      TEXT: 7 系统自动构建索引
+
+
+
+
+  - [图片 9] type=PICTURE (13)
+
+===== SLIDE 18 =====
+  - [标题 1] type=PLACEHOLDER (14)
+      TEXT: 案例4-RAG-搭建智能学习助手
+  - [文本框 4] type=TEXT_BOX (17)
+      TEXT: 8 查看切片效果
+
+
+
+
+
+
+
+  - [图片 2] type=PICTURE (13)
+
+===== SLIDE 19 =====
+  - [标题 1] type=PLACEHOLDER (14)
+      TEXT: 案例4-RAG-搭建智能学习助手
+  - [文本框 4] type=TEXT_BOX (17)
+      TEXT: 9 召回测试
+
+
+
+
+
+
+
+
+  - [图片 9] type=PICTURE (13)
+
+===== SLIDE 20 =====
+  - [标题 1] type=PLACEHOLDER (14)
+      TEXT: 案例4-RAG-搭建智能学习助手
+  - [文本框 4] type=TEXT_BOX (17)
+      TEXT: 10 一个提示词+知识库的智能体创建成功
+
+
+
+
+
+
+
+
+
+  - [图片 8] type=PICTURE (13)
+
+===== SLIDE 21 =====
+  - [Google Shape;223;p37] type=AUTO_SHAPE (1)
+  - [图片 2] type=PICTURE (13)
+  - [Google Shape;221;p37] type=PLACEHOLDER (14)
+      TEXT: 作业安排
+  - [Google Shape;224;p37] type=PLACEHOLDER (14)
+      TEXT: 02
+
+===== SLIDE 22 =====
+  - [标题 1] type=PLACEHOLDER (14)
+      TEXT: 作业安排总览
+  - [总体要求] type=AUTO_SHAPE (1)
+      TEXT: 基础实验必做，综合实践 A、B 任选一项。
+  - [题目分值] type=AUTO_SHAPE (1)
+      TEXT: 共100分
+  - [分隔线 0] type=AUTO_SHAPE (1)
+  - [第一题] type=AUTO_SHAPE (1)
+      TEXT: 必做
+  - [可配置对话智能体] type=AUTO_SHAPE (1)
+      TEXT: 基础实验 · 可配置对话智能体
+  - [任务摘要 0] type=AUTO_SHAPE (1)
+      TEXT: 在同一个智能体中先做固定任务，再加变量并测试。
+  - [分值 0] type=AUTO_SHAPE (1)
+      TEXT: 40 分
+  - [分隔线 1] type=AUTO_SHAPE (1)
+  - [第二题] type=AUTO_SHAPE (1)
+      TEXT: 选做 A
+  - [RAG 与 MCP 多源信息核验] type=AUTO_SHAPE (1)
+      TEXT: 综合实践 · 多源信息核验智能体
+  - [任务摘要 1] type=AUTO_SHAPE (1)
+      TEXT: 接入知识库，对照指定网页的公开资料，给出有依据的核验结果。
+  - [分值 1] type=AUTO_SHAPE (1)
+      TEXT: 60 分
+  - [分隔线 2] type=AUTO_SHAPE (1)
+  - [第三题] type=AUTO_SHAPE (1)
+      TEXT: 选做 B
+  - [开放式智能体设计与验证] type=AUTO_SHAPE (1)
+      TEXT: 综合实践 · 自选场景智能体
+  - [任务摘要 2] type=AUTO_SHAPE (1)
+      TEXT: 完成一个具体任务，可按需接入知识库、变量或平台可用工具。
+  - [分值 2] type=AUTO_SHAPE (1)
+      TEXT: 60 分
+  - [作业提交] type=AUTO_SHAPE (1)
+      TEXT: 总分 100 分，其中实验报告质量占 15 分。实验报告在学习通上提交，包括实验记录。
+截止时间：2026.12.3
+
+===== SLIDE 23 =====
+  - [标题 1] type=PLACEHOLDER (14)
+      TEXT: 基础实验  可配置对话智能体（必做）
+  - [任务概述] type=AUTO_SHAPE (1)
+      TEXT: 搭建一个对话智能体，保存固定任务和加入变量后的测试结果。
+  - [题目分值] type=AUTO_SHAPE (1)
+      TEXT: 40 分
+  - [概述分隔线] type=AUTO_SHAPE (1)
+  - [任务要求] type=AUTO_SHAPE (1)
+      TEXT: 任务要求
+  - [评分标准] type=AUTO_SHAPE (1)
+      TEXT: 评分标准
+  - [搭建两个版本] type=AUTO_SHAPE (1)
+      TEXT: 搭建并测试基础版
+  - [操作 1] type=AUTO_SHAPE (1)
+      TEXT: 自选一个具体任务，填写名称、开场白和提示词，在调试区保存一次基线结果。
+  - [测试参数与交互] type=AUTO_SHAPE (1)
+      TEXT: 添加变量并测试
+  - [操作 2] type=AUTO_SHAPE (1)
+      TEXT: 在同一个智能体中添加至少 1 个变量并插入提示词，换两组取值，观察输出变化。
+  - [修改提示词并复测] type=AUTO_SHAPE (1)
+      TEXT: 改一次提示词
+  - [操作 3] type=AUTO_SHAPE (1)
+      TEXT: 找出一处可改进的地方，修改提示词，用原输入复测并说明变化。
+  - [评分项 1] type=AUTO_SHAPE (1)
+      TEXT: 基础配置与首次运行
+  - [评分项分值 1] type=AUTO_SHAPE (1)
+      TEXT: 10 分
+  - [评分项分隔线 0] type=AUTO_SHAPE (1)
+  - [评分项 2] type=AUTO_SHAPE (1)
+      TEXT: 变量配置与两组测试
+  - [评分项分值 2] type=AUTO_SHAPE (1)
+      TEXT: 15 分
+  - [评分项分隔线 1] type=AUTO_SHAPE (1)
+  - [评分项 3] type=AUTO_SHAPE (1)
+      TEXT: 提示词修改与同题复测
+  - [评分项分值 3] type=AUTO_SHAPE (1)
+      TEXT: 10 分
+  - [评分项分隔线 2] type=AUTO_SHAPE (1)
+  - [评分项 4] type=AUTO_SHAPE (1)
+      TEXT: 实验报告质量
+  - [评分项分值 4] type=AUTO_SHAPE (1)
+      TEXT: 5 分
+  - [报告证据分隔线] type=AUTO_SHAPE (1)
+  - [报告证据标题] type=AUTO_SHAPE (1)
+      TEXT: 报告证据
+  - [报告证据] type=AUTO_SHAPE (1)
+      TEXT: 提交基础配置、变量设置与两组测试，以及修改前后的同题结果。可用同一个应用完成。
+
+===== SLIDE 24 =====
+  - [标题 1] type=PLACEHOLDER (14)
+      TEXT: 综合实践 A  多源信息核验智能体（任选其一）
+  - [任务概述] type=AUTO_SHAPE (1)
+      TEXT: 用知识库文档与指定网页的公开资料核对至少 2 条信息。
+  - [题目分值] type=AUTO_SHAPE (1)
+      TEXT: 60 分
+  - [概述分隔线] type=AUTO_SHAPE (1)
+  - [任务要求] type=AUTO_SHAPE (1)
+      TEXT: 任务要求
+  - [评分标准] type=AUTO_SHAPE (1)
+      TEXT: 评分标准
+  - [准备并检索资料] type=AUTO_SHAPE (1)
+      TEXT: 建库并接入智能体
+  - [操作 1] type=AUTO_SHAPE (1)
+      TEXT: 上传至少 1 份资料，在智能体「上下文」中添加该知识库。
+  - [调用工具并完成核验] type=AUTO_SHAPE (1)
+      TEXT: 完成一次资料核验
+  - [操作 2] type=AUTO_SHAPE (1)
+      TEXT: 可将公开网页摘录粘贴到对话中并注明网址。账号有合适工具时，也可用工具获取网页。
+  - [测试异常并复测] type=AUTO_SHAPE (1)
+      TEXT: 用原文检查结果
+  - [操作 3] type=AUTO_SHAPE (1)
+      TEXT: 区分一致、差异或无法确认。选一处证据不足的情况，记录智能体如何反馈。
+  - [评分项 1] type=AUTO_SHAPE (1)
+      TEXT: 选题与任务设计
+  - [评分项分值 1] type=AUTO_SHAPE (1)
+      TEXT: 10 分
+  - [评分项分隔线 0] type=AUTO_SHAPE (1)
+  - [评分项 2] type=AUTO_SHAPE (1)
+      TEXT: 搭建与配置
+  - [评分项分值 2] type=AUTO_SHAPE (1)
+      TEXT: 15 分
+  - [评分项分隔线 1] type=AUTO_SHAPE (1)
+  - [评分项 3] type=AUTO_SHAPE (1)
+      TEXT: 成果与核验
+  - [评分项分值 3] type=AUTO_SHAPE (1)
+      TEXT: 25 分
+  - [评分项分隔线 2] type=AUTO_SHAPE (1)
+  - [评分项 4] type=AUTO_SHAPE (1)
+      TEXT: 实验报告质量
+  - [评分项分值 4] type=AUTO_SHAPE (1)
+      TEXT: 10 分
+  - [报告证据分隔线] type=AUTO_SHAPE (1)
+  - [报告证据标题] type=AUTO_SHAPE (1)
+      TEXT: 报告证据
+  - [报告证据] type=AUTO_SHAPE (1)
+      TEXT: 提交建库与关联截图、网页来源、实际问答及核验表。若使用工具，附可见的调用记录。
+
+===== SLIDE 25 =====
+  - [标题 1] type=PLACEHOLDER (14)
+      TEXT: 综合实践 B  自选场景智能体（任选其一）
+  - [任务概述] type=AUTO_SHAPE (1)
+      TEXT: 自选真实场景，搭建一个能交付计划、清单或练习反馈的智能体。
+  - [题目分值] type=AUTO_SHAPE (1)
+      TEXT: 60 分
+  - [概述分隔线] type=AUTO_SHAPE (1)
+  - [任务要求] type=AUTO_SHAPE (1)
+      TEXT: 任务要求
+  - [评分标准] type=AUTO_SHAPE (1)
+      TEXT: 评分标准
+  - [自选场景并搭建] type=AUTO_SHAPE (1)
+      TEXT: 自选一个实际任务
+  - [操作 1] type=AUTO_SHAPE (1)
+      TEXT: 可在基础实验作品上继续改进。说明谁会使用、需要输入什么、最终交付什么。
+  - [完成三组测试] type=AUTO_SHAPE (1)
+      TEXT: 按需设计特色功能
+  - [操作 2] type=AUTO_SHAPE (1)
+      TEXT: 可接入知识库、添加变量或使用账号已有工具。也可加入追问、条件调整或结果检查。
+  - [展示一项特色设计] type=AUTO_SHAPE (1)
+      TEXT: 用两组输入验证效果
+  - [操作 3] type=AUTO_SHAPE (1)
+      TEXT: 测试正常使用和一种变化情形（如资料不足或条件改变），说明成果是否符合预期。
+  - [评分项 1] type=AUTO_SHAPE (1)
+      TEXT: 选题与任务设计
+  - [评分项分值 1] type=AUTO_SHAPE (1)
+      TEXT: 10 分
+  - [评分项分隔线 0] type=AUTO_SHAPE (1)
+  - [评分项 2] type=AUTO_SHAPE (1)
+      TEXT: 搭建与配置
+  - [评分项分值 2] type=AUTO_SHAPE (1)
+      TEXT: 15 分
+  - [评分项分隔线 1] type=AUTO_SHAPE (1)
+  - [评分项 3] type=AUTO_SHAPE (1)
+      TEXT: 成果与核验
+  - [评分项分值 3] type=AUTO_SHAPE (1)
+      TEXT: 25 分
+  - [评分项分隔线 2] type=AUTO_SHAPE (1)
+  - [评分项 4] type=AUTO_SHAPE (1)
+      TEXT: 实验报告质量
+  - [评分项分值 4] type=AUTO_SHAPE (1)
+      TEXT: 10 分
+  - [报告证据分隔线] type=AUTO_SHAPE (1)
+  - [报告证据标题] type=AUTO_SHAPE (1)
+      TEXT: 报告证据
+  - [报告证据] type=AUTO_SHAPE (1)
+      TEXT: 提交配置、两组测试截图及任务成果。挑一项特色设计，说明它解决了什么问题。
+
+===== SLIDE 26 =====
+  - [Google Shape;223;p37] type=AUTO_SHAPE (1)
+  - [图片 2] type=PICTURE (13)
+  - [Google Shape;221;p37] type=PLACEHOLDER (14)
+      TEXT: 提交流程
+  - [Google Shape;224;p37] type=PLACEHOLDER (14)
+      TEXT: 03
+
+===== SLIDE 27 =====
+  - [标题 1] type=PLACEHOLDER (14)
+      TEXT: 作业提交
+  - [文本框 5] type=TEXT_BOX (17)
+      TEXT: 在aix平台课程主页首页下，找到需要提交的作业，随机点击一个作业去提交，pdf提交在学习通平台
+
+  - [图片 2] type=PICTURE (13)
+
+===== SLIDE 28 =====
+  - [标题 1] type=PLACEHOLDER (14)
+  - [图片 2] type=PICTURE (13)

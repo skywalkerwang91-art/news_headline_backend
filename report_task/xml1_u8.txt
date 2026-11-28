@@ -1,0 +1,271 @@
+
+########## P16 text='一、实验目的'
+<w:p xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml">
+  <w:pPr>
+    <w:pStyle w:val="Normal"/>
+    <w:rPr>
+      <w:rFonts w:ascii="仿宋_GB2312;微软雅黑" w:hAnsi="仿宋_GB2312;微软雅黑" w:eastAsia="仿宋_GB2312;微软雅黑" w:hint="eastAsia"/>
+      <w:sz w:val="28"/>
+      <w:szCs w:val="28"/>
+    </w:rPr>
+  </w:pPr>
+  <w:r>
+    <w:rPr>
+      <w:rFonts w:ascii="仿宋_GB2312;微软雅黑" w:hAnsi="仿宋_GB2312;微软雅黑" w:hint="eastAsia" w:eastAsia="仿宋_GB2312;微软雅黑"/>
+      <w:sz w:val="28"/>
+      <w:szCs w:val="28"/>
+    </w:rPr>
+    <w:t>一、实验目的</w:t>
+  </w:r>
+</w:p>
+
+
+########## P22 text='二、实验原理'
+<w:p xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml">
+  <w:pPr>
+    <w:pStyle w:val="Normal"/>
+    <w:rPr>
+      <w:rFonts w:ascii="仿宋_GB2312;微软雅黑" w:hAnsi="仿宋_GB2312;微软雅黑" w:eastAsia="仿宋_GB2312;微软雅黑" w:hint="eastAsia"/>
+      <w:sz w:val="28"/>
+      <w:szCs w:val="28"/>
+    </w:rPr>
+  </w:pPr>
+  <w:r>
+    <w:rPr>
+      <w:rFonts w:ascii="仿宋_GB2312;微软雅黑" w:hAnsi="仿宋_GB2312;微软雅黑" w:hint="eastAsia" w:eastAsia="仿宋_GB2312;微软雅黑"/>
+      <w:sz w:val="28"/>
+      <w:szCs w:val="28"/>
+    </w:rPr>
+    <w:t>二、实验原理</w:t>
+  </w:r>
+</w:p>
+
+
+########## P27 text='三、实验步骤、数据记录及处理'
+<w:p xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml">
+  <w:pPr>
+    <w:pStyle w:val="Normal"/>
+    <w:rPr>
+      <w:rFonts w:ascii="仿宋_GB2312;微软雅黑" w:hAnsi="仿宋_GB2312;微软雅黑" w:eastAsia="仿宋_GB2312;微软雅黑"/>
+      <w:sz w:val="28"/>
+      <w:szCs w:val="28"/>
+    </w:rPr>
+  </w:pPr>
+  <w:r>
+    <w:rPr>
+      <w:rFonts w:ascii="仿宋_GB2312;微软雅黑" w:hAnsi="仿宋_GB2312;微软雅黑" w:hint="eastAsia" w:eastAsia="仿宋_GB2312;微软雅黑"/>
+      <w:sz w:val="28"/>
+      <w:szCs w:val="28"/>
+    </w:rPr>
+    <w:t>三、实验步骤、数据记录及处理</w:t>
+  </w:r>
+</w:p>
+
+
+########## P28 text='一 基础实验 · 可配置对话智能体'
+<w:p xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml">
+  <w:pPr>
+    <w:pStyle w:val="Normal"/>
+    <w:ind w:firstLine="420" w:end="0"/>
+    <w:rPr>
+      <w:rFonts w:ascii="仿宋_GB2312;微软雅黑" w:hAnsi="仿宋_GB2312;微软雅黑" w:eastAsia="仿宋_GB2312;微软雅黑"/>
+      <w:szCs w:val="21"/>
+    </w:rPr>
+  </w:pPr>
+  <w:r>
+    <w:rPr>
+      <w:rFonts w:ascii="仿宋_GB2312;微软雅黑" w:hAnsi="仿宋_GB2312;微软雅黑" w:hint="eastAsia" w:eastAsia="仿宋_GB2312;微软雅黑"/>
+      <w:szCs w:val="21"/>
+    </w:rPr>
+    <w:t xml:space="preserve">一 </w:t>
+  </w:r>
+  <w:r>
+    <w:rPr>
+      <w:rFonts w:ascii="仿宋_GB2312;微软雅黑" w:hAnsi="仿宋_GB2312;微软雅黑" w:eastAsia="仿宋_GB2312;微软雅黑"/>
+      <w:szCs w:val="21"/>
+    </w:rPr>
+    <w:t xml:space="preserve">基础实验 </w:t>
+  </w:r>
+  <w:r>
+    <w:rPr>
+      <w:rFonts w:eastAsia="仿宋_GB2312;微软雅黑" w:ascii="仿宋_GB2312;微软雅黑" w:hAnsi="仿宋_GB2312;微软雅黑"/>
+      <w:szCs w:val="21"/>
+    </w:rPr>
+    <w:t xml:space="preserve">· </w:t>
+  </w:r>
+  <w:r>
+    <w:rPr>
+      <w:rFonts w:ascii="仿宋_GB2312;微软雅黑" w:hAnsi="仿宋_GB2312;微软雅黑" w:eastAsia="仿宋_GB2312;微软雅黑"/>
+      <w:szCs w:val="21"/>
+    </w:rPr>
+    <w:t>可配置对话智能体</w:t>
+  </w:r>
+</w:p>
+
+
+########## P29 text='基础配置与首次运行'
+<w:p xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml">
+  <w:pPr>
+    <w:pStyle w:val="Normal"/>
+    <w:numPr>
+      <w:ilvl w:val="0"/>
+      <w:numId w:val="2"/>
+    </w:numPr>
+    <w:rPr>
+      <w:rFonts w:ascii="仿宋_GB2312;微软雅黑" w:hAnsi="仿宋_GB2312;微软雅黑" w:eastAsia="仿宋_GB2312;微软雅黑"/>
+      <w:sz w:val="18"/>
+      <w:szCs w:val="18"/>
+    </w:rPr>
+  </w:pPr>
+  <w:r>
+    <w:rPr>
+      <w:rFonts w:ascii="仿宋_GB2312;微软雅黑" w:hAnsi="仿宋_GB2312;微软雅黑" w:eastAsia="仿宋_GB2312;微软雅黑"/>
+      <w:sz w:val="18"/>
+      <w:szCs w:val="18"/>
+    </w:rPr>
+    <w:t>基础配置与首次运行</w:t>
+  </w:r>
+</w:p>
+
+
+########## P30 text='通过设置提示词prompt,定义智能体的人格设定和行为'
+<w:p xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml">
+  <w:pPr>
+    <w:pStyle w:val="Normal"/>
+    <w:ind w:start="1200" w:end="0"/>
+    <w:rPr>
+      <w:rFonts w:ascii="仿宋_GB2312;微软雅黑" w:hAnsi="仿宋_GB2312;微软雅黑" w:eastAsia="仿宋_GB2312;微软雅黑" w:hint="eastAsia"/>
+      <w:sz w:val="15"/>
+      <w:szCs w:val="15"/>
+    </w:rPr>
+  </w:pPr>
+  <w:r>
+    <w:rPr>
+      <w:rFonts w:ascii="仿宋_GB2312;微软雅黑" w:hAnsi="仿宋_GB2312;微软雅黑" w:hint="eastAsia" w:eastAsia="仿宋_GB2312;微软雅黑"/>
+      <w:sz w:val="15"/>
+      <w:szCs w:val="15"/>
+    </w:rPr>
+    <w:t>通过设置提示词</w:t>
+  </w:r>
+  <w:r>
+    <w:rPr>
+      <w:rFonts w:eastAsia="仿宋_GB2312;微软雅黑" w:hint="eastAsia" w:ascii="仿宋_GB2312;微软雅黑" w:hAnsi="仿宋_GB2312;微软雅黑"/>
+      <w:sz w:val="15"/>
+      <w:szCs w:val="15"/>
+    </w:rPr>
+    <w:t>prompt,</w:t>
+  </w:r>
+  <w:r>
+    <w:rPr>
+      <w:rFonts w:ascii="仿宋_GB2312;微软雅黑" w:hAnsi="仿宋_GB2312;微软雅黑" w:hint="eastAsia" w:eastAsia="仿宋_GB2312;微软雅黑"/>
+      <w:sz w:val="15"/>
+      <w:szCs w:val="15"/>
+    </w:rPr>
+    <w:t>定义智能体的人格设定和行为</w:t>
+  </w:r>
+</w:p>
+
+
+########## P72 text='二 综合实践 · 多源信息核验智能体'
+<w:p xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml">
+  <w:pPr>
+    <w:pStyle w:val="Normal"/>
+    <w:ind w:firstLine="420" w:end="0"/>
+    <w:rPr>
+      <w:rFonts w:ascii="仿宋_GB2312;微软雅黑" w:hAnsi="仿宋_GB2312;微软雅黑" w:eastAsia="仿宋_GB2312;微软雅黑"/>
+      <w:szCs w:val="21"/>
+    </w:rPr>
+  </w:pPr>
+  <w:r>
+    <w:rPr>
+      <w:rFonts w:ascii="仿宋_GB2312;微软雅黑" w:hAnsi="仿宋_GB2312;微软雅黑" w:hint="eastAsia" w:eastAsia="仿宋_GB2312;微软雅黑"/>
+      <w:szCs w:val="21"/>
+    </w:rPr>
+    <w:t xml:space="preserve">二 </w:t>
+  </w:r>
+  <w:r>
+    <w:rPr>
+      <w:rFonts w:ascii="仿宋_GB2312;微软雅黑" w:hAnsi="仿宋_GB2312;微软雅黑" w:eastAsia="仿宋_GB2312;微软雅黑"/>
+      <w:szCs w:val="21"/>
+    </w:rPr>
+    <w:t xml:space="preserve">综合实践 </w:t>
+  </w:r>
+  <w:r>
+    <w:rPr>
+      <w:rFonts w:eastAsia="仿宋_GB2312;微软雅黑" w:ascii="仿宋_GB2312;微软雅黑" w:hAnsi="仿宋_GB2312;微软雅黑"/>
+      <w:szCs w:val="21"/>
+    </w:rPr>
+    <w:t xml:space="preserve">· </w:t>
+  </w:r>
+  <w:r>
+    <w:rPr>
+      <w:rFonts w:ascii="仿宋_GB2312;微软雅黑" w:hAnsi="仿宋_GB2312;微软雅黑" w:eastAsia="仿宋_GB2312;微软雅黑"/>
+      <w:szCs w:val="21"/>
+    </w:rPr>
+    <w:t>多源信息核验智能体</w:t>
+  </w:r>
+</w:p>
+
+
+########## P73 text='选题与任务设计'
+<w:p xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml">
+  <w:pPr>
+    <w:pStyle w:val="Normal"/>
+    <w:numPr>
+      <w:ilvl w:val="0"/>
+      <w:numId w:val="3"/>
+    </w:numPr>
+    <w:rPr>
+      <w:rFonts w:ascii="仿宋_GB2312;微软雅黑" w:hAnsi="仿宋_GB2312;微软雅黑" w:eastAsia="仿宋_GB2312;微软雅黑"/>
+      <w:sz w:val="18"/>
+      <w:szCs w:val="18"/>
+    </w:rPr>
+  </w:pPr>
+  <w:r>
+    <w:rPr>
+      <w:rFonts w:ascii="仿宋_GB2312;微软雅黑" w:hAnsi="仿宋_GB2312;微软雅黑" w:eastAsia="仿宋_GB2312;微软雅黑"/>
+      <w:sz w:val="18"/>
+      <w:szCs w:val="18"/>
+    </w:rPr>
+    <w:t>选题与任务设计</w:t>
+  </w:r>
+</w:p>
+
+
+########## P74 text='场景设定：高考/考研季，学生经常被网络上过时或错误的招生信息误导。'
+<w:p xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml">
+  <w:pPr>
+    <w:pStyle w:val="Normal"/>
+    <w:ind w:start="1200" w:end="0"/>
+    <w:rPr>
+      <w:rFonts w:ascii="仿宋_GB2312;微软雅黑" w:hAnsi="仿宋_GB2312;微软雅黑" w:eastAsia="仿宋_GB2312;微软雅黑" w:hint="eastAsia"/>
+      <w:sz w:val="15"/>
+      <w:szCs w:val="15"/>
+    </w:rPr>
+  </w:pPr>
+  <w:r>
+    <w:rPr>
+      <w:rFonts w:ascii="仿宋_GB2312;微软雅黑" w:hAnsi="仿宋_GB2312;微软雅黑" w:hint="eastAsia" w:eastAsia="仿宋_GB2312;微软雅黑"/>
+      <w:sz w:val="15"/>
+      <w:szCs w:val="15"/>
+    </w:rPr>
+    <w:t>场景设定：高考</w:t>
+  </w:r>
+  <w:r>
+    <w:rPr>
+      <w:rFonts w:eastAsia="仿宋_GB2312;微软雅黑" w:hint="eastAsia" w:ascii="仿宋_GB2312;微软雅黑" w:hAnsi="仿宋_GB2312;微软雅黑"/>
+      <w:sz w:val="15"/>
+      <w:szCs w:val="15"/>
+    </w:rPr>
+    <w:t>/</w:t>
+  </w:r>
+  <w:r>
+    <w:rPr>
+      <w:rFonts w:ascii="仿宋_GB2312;微软雅黑" w:hAnsi="仿宋_GB2312;微软雅黑" w:hint="eastAsia" w:eastAsia="仿宋_GB2312;微软雅黑"/>
+      <w:sz w:val="15"/>
+      <w:szCs w:val="15"/>
+    </w:rPr>
+    <w:t>考研季，学生经常被网络上过时或错误的招生信息误导。</w:t>
+  </w:r>
+</w:p>
+
